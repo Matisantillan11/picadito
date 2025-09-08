@@ -1,26 +1,70 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
- */
-
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
-
 export const Colors = {
   light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    text: {
+      50: "#f2f8fd",
+      100: "#e3effb",
+      200: "#2c3e50"
+    },
+    background: "#fff",
+    borders: {  
+      50: '#f5f7fa',
+      100: '#eaeff4',
+      200: '#cfdce8',
+      300: '#a6bfd3',
+      400: '#759cbb',
+      500: '#5480a3',
+      600: '#416788',
+      700: '#35526f',
+      800: '#2f475d',
+      900: '#2c3e50',
+      950: '#1d2834',
+    },
+    primary: {
+      50: "#f2f8fd",
+      100: "#e3effb",
+      200: "#c1dff6",
+      300: "#8ac5ef",
+      400: "#4ca7e4",
+      500: "#3498db",
+      600: "#176fb2",
+      700: "#145990",
+      800: "#144c78",
+      900: "#164064",
+      950: "#0f2942",
+    },
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    text: {
+      50: "#f2f8fd",
+      100: "#e3effb",
+      200: "#c1dff6",
+    },
+    background: "#2c3e50",
+    borders: {  
+      50: '#f5f7fa',
+      100: '#eaeff4',
+      200: '#cfdce8',
+      300: '#a6bfd3',
+      400: '#759cbb',
+      500: '#5480a3',
+      600: '#416788',
+      700: '#35526f',
+      800: '#2f475d',
+      900: '#2c3e50',
+      950: '#1d2834',
+    },
+    primary: {
+      50: "#f2f8fd",
+      100: "#e3effb",
+      200: "#c1dff6",
+      300: "#8ac5ef",
+      400: "#4ca7e4",
+      500: "#3498db",
+      600: "#176fb2",
+      700: "#145990",
+      800: "#144c78",
+      900: "#164064",
+      950: "#0f2942",
+    },
   },
 };
