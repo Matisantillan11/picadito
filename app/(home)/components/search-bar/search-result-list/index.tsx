@@ -31,7 +31,7 @@ export default function SearchResultList({
   };
 
   const filteredStadiums = options.filter((stadium) => {
-    return stadium.nombre.toLowerCase().includes(searchQuery.toLowerCase());
+    return stadium.name.toLowerCase().includes(searchQuery.toLowerCase());
   });
 
   return (
@@ -64,7 +64,7 @@ export default function SearchResultList({
                   { color: Colors[colorScheme ?? "light"].text[200] },
                 ]}
               >
-                {item.nombre}
+                {item.name}
               </Text>
               <Text
                 style={[
@@ -72,7 +72,7 @@ export default function SearchResultList({
                   { color: Colors[colorScheme ?? "light"].borders[400] },
                 ]}
               >
-                {item.direccion}
+                {item.address}
               </Text>
               <View style={styles.searchResultMeta}>
                 <View style={styles.ratingContainer}>
@@ -94,7 +94,7 @@ export default function SearchResultList({
                     { color: Colors[colorScheme ?? "light"].primary[600] },
                   ]}
                 >
-                  ${item.precio.toLocaleString()}
+                  ${item.price.toLocaleString()}
                 </Text>
               </View>
             </View>

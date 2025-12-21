@@ -16,7 +16,7 @@ import SearchBar from "./components/search-bar";
 import SearchResultList from "./components/search-bar/search-result-list";
 import { Stadium } from "./components/search-bar/types";
 import StadiumDetails from "./components/stadium-details";
-import { canchas } from "./stadiums";
+import { stadiums } from "./stadiums";
 
 export default function HomeScreen() {
   const [selectedStadium, setSelectedStadium] = useState<Stadium | null>(null);
@@ -47,7 +47,7 @@ export default function HomeScreen() {
   }, [slideAnim, screenHeight]);
 
   const handleMarkerSelect = (markerId: string) => {
-    const stadium = canchas.find((c) => c.id.toString() === markerId);
+    const stadium = stadiums.find((c) => c.id.toString() === markerId);
 
     if (stadium) {
       setSelectedStadium(stadium as Stadium);
@@ -75,8 +75,8 @@ export default function HomeScreen() {
       if (mapRef.current) {
         mapRef.current.animateToRegion(
           {
-            latitude: stadium.coordenadas[0],
-            longitude: stadium.coordenadas[1],
+            latitude: stadium.coordinates[0],
+            longitude: stadium.coordinates[1],
             latitudeDelta: 0.01,
             longitudeDelta: 0.01,
           },
@@ -105,7 +105,7 @@ export default function HomeScreen() {
       <SearchBar onOpenAllStadiumsList={openAllStadiumsList}>
         {({ searchQuery, setSearchQuery }) => (
           <SearchResultList
-            options={canchas as any}
+            options={stadiums}
             searchQuery={searchQuery}
             updateSearchQuery={setSearchQuery}
             updateSelectedStadium={updateSelectedStadium}

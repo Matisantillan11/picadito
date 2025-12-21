@@ -1,15 +1,15 @@
 import { Stadium } from "./components/search-bar/types";
 
-export const canchas = [
+export const stadiums = [
   {
     id: 1,
-    nombre: "Complejo Deportivo Los Pinos",
-    precio: 35000,
-    direccion: "Av. Rafael Núñez 4567, Córdoba",
-    telefono: "+54 351 456-7890",
-    imagen:
+    name: "Complejo Deportivo Los Pinos",
+    price: 35000,
+    address: "Av. Rafael Núñez 4567, Córdoba",
+    phone: "+54 351 456-7890",
+    image:
       "/placeholder.svg?height=300&width=500&text=Cancha+Los+Pinos+con+césped+sintético",
-    horarios: [
+    availableHours: [
       "08:00",
       "09:00",
       "10:00",
@@ -20,8 +20,8 @@ export const canchas = [
       "20:00",
       "21:00",
     ],
-    coordenadas: [-31.4135, -64.1811],
-    disponible: true,
+    coordinates: [-31.4135, -64.1811],
+    available: true,
     rating: 4.8,
     reviews: 127,
     amenities: [
@@ -33,13 +33,13 @@ export const canchas = [
   },
   {
     id: 2,
-    nombre: "Fútbol Club Barrio Norte",
-    precio: 32000,
-    direccion: "Bv. San Juan 2890, Córdoba",
-    telefono: "+54 351 234-5678",
-    imagen:
+    name: "Fútbol Club Barrio Norte",
+    price: 32000,
+    address: "Bv. San Juan 2890, Córdoba",
+    phone: "+54 351 234-5678",
+    image:
       "/placeholder.svg?height=300&width=500&text=Club+Barrio+Norte+cancha+profesional",
-    horarios: [
+    availableHours: [
       "09:00",
       "10:00",
       "11:00",
@@ -49,21 +49,21 @@ export const canchas = [
       "20:00",
       "21:00",
     ],
-    coordenadas: [-31.4201, -64.1888],
-    disponible: true,
+    coordinates: [-31.4201, -64.1888],
+    available: true,
     rating: 4.6,
     reviews: 89,
     amenities: ["Vestuarios", "Buffet", "Estacionamiento", "Duchas calientes"],
   },
   {
     id: 3,
-    nombre: "Complejo Deportivo Villa Allende",
-    precio: 45000,
-    direccion: "Ruta E53 Km 15, Villa Allende",
-    telefono: "+54 351 345-6789",
-    imagen:
+    name: "Complejo Deportivo Villa Allende",
+    price: 45000,
+    address: "Ruta E53 Km 15, Villa Allende",
+    phone: "+54 351 345-6789",
+    image:
       "/placeholder.svg?height=300&width=500&text=Villa+Allende+complejo+premium",
-    horarios: [
+    availableHours: [
       "08:00",
       "09:00",
       "15:00",
@@ -73,8 +73,8 @@ export const canchas = [
       "19:00",
       "20:00",
     ],
-    coordenadas: [-31.2951, -64.2926],
-    disponible: true,
+    coordinates: [-31.2951, -64.2926],
+    available: true,
     rating: 4.9,
     reviews: 203,
     amenities: [
@@ -87,28 +87,36 @@ export const canchas = [
   },
   {
     id: 4,
-    nombre: "Cancha Municipal Güemes",
-    precio: 30000,
-    direccion: "Av. Colón 5432, Córdoba",
-    telefono: "+54 351 567-8901",
-    imagen:
+    name: "Cancha Municipal Güemes",
+    price: 30000,
+    address: "Av. Colón 5432, Córdoba",
+    phone: "+54 351 567-8901",
+    image:
       "/placeholder.svg?height=300&width=500&text=Municipal+Güemes+cancha+municipal",
-    horarios: ["14:00", "15:00", "16:00", "17:00", "18:00", "19:00", "20:00"],
-    coordenadas: [-31.4173, -64.1835],
-    disponible: false,
+    availableHours: [
+      "14:00",
+      "15:00",
+      "16:00",
+      "17:00",
+      "18:00",
+      "19:00",
+      "20:00",
+    ],
+    coordinates: [-31.4173, -64.1835],
+    available: false,
     rating: 4.2,
     reviews: 56,
     amenities: ["Vestuarios", "Estacionamiento gratuito"],
   },
   {
     id: 5,
-    nombre: "Complejo La Cantera",
-    precio: 38000,
-    direccion: "Camino a La Calera 1234, Córdoba",
-    telefono: "+54 351 678-9012",
-    imagen:
+    name: "Complejo La Cantera",
+    price: 38000,
+    address: "Camino a La Calera 1234, Córdoba",
+    phone: "+54 351 678-9012",
+    image:
       "/placeholder.svg?height=300&width=500&text=La+Cantera+vista+panorámica",
-    horarios: [
+    availableHours: [
       "08:00",
       "09:00",
       "10:00",
@@ -120,8 +128,8 @@ export const canchas = [
       "21:00",
       "22:00",
     ],
-    coordenadas: [-31.3951, -64.1426],
-    disponible: true,
+    coordinates: [-31.3951, -64.1426],
+    available: true,
     rating: 4.7,
     reviews: 145,
     amenities: [
@@ -133,13 +141,13 @@ export const canchas = [
   },
   {
     id: 6,
-    nombre: "Fútbol 5 Nueva Córdoba",
-    precio: 42000,
-    direccion: "Av. Hipólito Yrigoyen 1890, Nueva Córdoba",
-    telefono: "+54 351 789-0123",
-    imagen:
+    name: "Fútbol 5 Nueva Córdoba",
+    price: 42000,
+    address: "Av. Hipólito Yrigoyen 1890, Nueva Córdoba",
+    phone: "+54 351 789-0123",
+    image:
       "/placeholder.svg?height=300&width=500&text=Nueva+Córdoba+moderno+complejo",
-    horarios: [
+    availableHours: [
       "07:00",
       "08:00",
       "09:00",
@@ -149,8 +157,8 @@ export const canchas = [
       "21:00",
       "22:00",
     ],
-    coordenadas: [-31.424, -64.1887],
-    disponible: true,
+    coordinates: [-31.424, -64.1887],
+    available: true,
     rating: 4.8,
     reviews: 178,
     amenities: [
@@ -162,13 +170,13 @@ export const canchas = [
   },
   {
     id: 7,
-    nombre: "Complejo Deportivo Cerro de las Rosas",
-    precio: 48000,
-    direccion: "Av. Rafael Núñez 6789, Cerro de las Rosas",
-    telefono: "+54 351 890-1234",
-    imagen:
+    name: "Complejo Deportivo Cerro de las Rosas",
+    price: 48000,
+    address: "Av. Rafael Núñez 6789, Cerro de las Rosas",
+    phone: "+54 351 890-1234",
+    image:
       "/placeholder.svg?height=300&width=500&text=Cerro+de+las+Rosas+premium",
-    horarios: [
+    availableHours: [
       "08:00",
       "09:00",
       "10:00",
@@ -178,8 +186,8 @@ export const canchas = [
       "20:00",
       "21:00",
     ],
-    coordenadas: [-31.3751, -64.1951],
-    disponible: true,
+    coordinates: [-31.3751, -64.1951],
+    available: true,
     rating: 4.9,
     reviews: 234,
     amenities: [
@@ -191,28 +199,35 @@ export const canchas = [
   },
   {
     id: 8,
-    nombre: "Fútbol Club Alberdi",
-    precio: 33000,
-    direccion: "Av. Vélez Sársfield 2456, Alberdi",
-    telefono: "+54 351 901-2345",
-    imagen:
+    name: "Fútbol Club Alberdi",
+    price: 33000,
+    address: "Av. Vélez Sársfield 2456, Alberdi",
+    phone: "+54 351 901-2345",
+    image:
       "/placeholder.svg?height=300&width=500&text=Club+Alberdi+tradicional",
-    horarios: ["15:00", "16:00", "17:00", "18:00", "19:00", "20:00", "21:00"],
-    coordenadas: [-31.4051, -64.2051],
-    disponible: true,
+    availableHours: [
+      "15:00",
+      "16:00",
+      "17:00",
+      "18:00",
+      "19:00",
+      "20:00",
+      "21:00",
+    ],
+    coordinates: [-31.4051, -64.2051],
+    available: true,
     rating: 4.4,
     reviews: 92,
     amenities: ["Vestuarios", "Cantina", "Estacionamiento"],
   },
   {
     id: 9,
-    nombre: "Complejo Deportivo Arguello",
-    precio: 36000,
-    direccion: "Recta Martinoli 3456, Arguello",
-    telefono: "+54 351 012-3456",
-    imagen:
-      "/placeholder.svg?height=300&width=500&text=Arguello+césped+natural",
-    horarios: [
+    name: "Complejo Deportivo Arguello",
+    price: 36000,
+    address: "Recta Martinoli 3456, Arguello",
+    phone: "+54 351 012-3456",
+    image: "/placeholder.svg?height=300&width=500&text=Arguello+césped+natural",
+    availableHours: [
       "08:00",
       "09:00",
       "16:00",
@@ -222,8 +237,8 @@ export const canchas = [
       "20:00",
       "21:00",
     ],
-    coordenadas: [-31.3451, -64.2351],
-    disponible: true,
+    coordinates: [-31.3451, -64.2351],
+    available: true,
     rating: 4.6,
     reviews: 156,
     amenities: [
@@ -235,12 +250,12 @@ export const canchas = [
   },
   {
     id: 10,
-    nombre: "Fútbol 5 Barrio Jardín",
-    precio: 40000,
-    direccion: "Av. Armada Argentina 4567, Barrio Jardín",
-    telefono: "+54 351 123-4567",
-    imagen: "/placeholder.svg?height=300&width=500&text=Barrio+Jardín+moderno",
-    horarios: [
+    name: "Fútbol 5 Barrio Jardín",
+    price: 40000,
+    address: "Av. Armada Argentina 4567, Barrio Jardín",
+    phone: "+54 351 123-4567",
+    image: "/placeholder.svg?height=300&width=500&text=Barrio+Jardín+moderno",
+    availableHours: [
       "07:00",
       "08:00",
       "09:00",
@@ -251,21 +266,29 @@ export const canchas = [
       "21:00",
       "22:00",
     ],
-    coordenadas: [-31.3851, -64.1651],
-    disponible: true,
+    coordinates: [-31.3851, -64.1651],
+    available: true,
     rating: 4.7,
     reviews: 189,
     amenities: ["Climatización", "WiFi", "Estacionamiento", "Buffet"],
   },
   {
     id: 11,
-    nombre: "Complejo Deportivo Maipú",
-    precio: 34000,
-    direccion: "Av. Maipú 5678, Córdoba",
-    telefono: "+54 351 234-5678",
-    imagen: "/placeholder.svg?height=300&width=500&text=Maipú+familiar",
-    horarios: ["14:00", "15:00", "16:00", "17:00", "18:00", "19:00", "20:00"],
-    coordenadas: [-31.4351, -64.1751],
+    name: "Complejo Deportivo Maipú",
+    price: 34000,
+    address: "Av. Maipú 5678, Córdoba",
+    phone: "+54 351 234-5678",
+    image: "/placeholder.svg?height=300&width=500&text=Maipú+familiar",
+    availableHours: [
+      "14:00",
+      "15:00",
+      "16:00",
+      "17:00",
+      "18:00",
+      "19:00",
+      "20:00",
+    ],
+    coordinates: [-31.4351, -64.1751],
     disponible: true,
     rating: 4.3,
     reviews: 78,
@@ -273,13 +296,13 @@ export const canchas = [
   },
   {
     id: 12,
-    nombre: "Fútbol Club Villa Carlos Paz",
-    precio: 44000,
-    direccion: "Av. San Martín 789, Villa Carlos Paz",
-    telefono: "+54 3541 456-789",
-    imagen:
+    name: "Fútbol Club Villa Carlos Paz",
+    price: 44000,
+    address: "Av. San Martín 789, Villa Carlos Paz",
+    phone: "+54 3541 456-789",
+    image:
       "/placeholder.svg?height=300&width=500&text=Carlos+Paz+vista+al+lago",
-    horarios: [
+    availableHours: [
       "08:00",
       "09:00",
       "10:00",
@@ -289,8 +312,8 @@ export const canchas = [
       "19:00",
       "20:00",
     ],
-    coordenadas: [-31.4251, -64.4951],
-    disponible: true,
+    coordinates: [-31.4251, -64.4951],
+    available: true,
     rating: 4.8,
     reviews: 167,
     amenities: ["Vista al lago", "Restaurante", "Estacionamiento", "Piscina"],

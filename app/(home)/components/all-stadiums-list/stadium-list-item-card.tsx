@@ -36,7 +36,7 @@ export default function StadiumListItemCard({
             { color: Colors[colorScheme ?? "light"].text[200] },
           ]}
         >
-          {stadium.nombre}
+          {stadium.name}
         </Text>
         <Text
           style={[
@@ -46,7 +46,7 @@ export default function StadiumListItemCard({
             },
           ]}
         >
-          {stadium.direccion}
+          {stadium.address}
         </Text>
         <View style={styles.stadiumListMeta}>
           <Rating reviews={stadium.reviews} rating={stadium.rating} />
@@ -58,18 +58,18 @@ export default function StadiumListItemCard({
               },
             ]}
           >
-            ${stadium.precio.toLocaleString()}
+            ${stadium.price.toLocaleString()}
           </Text>
           <View
             style={[
               styles.availabilityBadge,
               {
-                backgroundColor: stadium.disponible ? "#10B981" : "#EF4444",
+                backgroundColor: stadium.available ? "#10B981" : "#EF4444",
               },
             ]}
           >
             <Text style={styles.availabilityText}>
-              {stadium.disponible ? "Disponible" : "No disponible"}
+              {stadium.available ? "Disponible" : "No disponible"}
             </Text>
           </View>
         </View>

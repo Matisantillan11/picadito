@@ -10,7 +10,7 @@ import {
 } from "react-native";
 import { Colors } from "~/constants/colors";
 import { useColorScheme } from "~/hooks/useColorScheme";
-import { canchas } from "../../stadiums";
+import { stadiums } from "../../stadiums";
 import { Stadium } from "../search-bar/types";
 import StadiumListItemCard from "./stadium-list-item-card";
 
@@ -61,11 +61,11 @@ export default function AllStadiumsList({
               fontSize: 12,
             }}
           >
-            {canchas.length} canchas disponibles
+            {stadiums.length} canchas disponibles
           </Text>
         </View>
 
-        {canchas.map((stadium) => (
+        {stadiums.map((stadium) => (
           <StadiumListItemCard
             key={stadium.id}
             stadium={stadium}

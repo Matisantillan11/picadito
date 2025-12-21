@@ -3,7 +3,7 @@ import { StyleSheet, View } from "react-native";
 import MapView, { Marker } from "react-native-maps";
 import { Colors } from "~/constants/colors";
 import { useColorScheme } from "~/hooks/useColorScheme";
-import { canchas } from "../../stadiums";
+import { stadiums } from "../../stadiums";
 
 export default function Map({
   onSelect,
@@ -33,13 +33,13 @@ export default function Map({
         userLocationPriority="high"
         showsMyLocationButton
       >
-        {canchas.map((stadium) => (
+        {stadiums.map((stadium) => (
           <Marker
             key={stadium.id}
             identifier={stadium.id.toString()}
             coordinate={{
-              latitude: stadium.coordenadas[0],
-              longitude: stadium.coordenadas[1],
+              latitude: stadium.coordinates[0],
+              longitude: stadium.coordinates[1],
             }}
             onSelect={() => onSelect(stadium.id.toString())}
             anchor={{ x: 0.5, y: 1 }}
@@ -49,7 +49,7 @@ export default function Map({
                 style={[
                   styles.markerPin,
                   {
-                    backgroundColor: stadium.disponible
+                    backgroundColor: stadium.available
                       ? Colors[colorScheme ?? "light"].primary[500]
                       : Colors[colorScheme ?? "light"].borders[400],
                   },

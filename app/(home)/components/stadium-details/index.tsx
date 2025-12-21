@@ -54,7 +54,7 @@ export default function StadiumDetails({
                 { color: Colors[colorScheme ?? "light"].text[200] },
               ]}
             >
-              {selectedStadium?.nombre}
+              {selectedStadium?.name}
             </Text>
             <Rating
               reviews={selectedStadium?.reviews || 0}
@@ -76,12 +76,11 @@ export default function StadiumDetails({
                   { color: Colors[colorScheme ?? "light"].text[200] },
                 ]}
               >
-                {selectedStadium?.direccion}
+                {selectedStadium?.address}
               </Text>
             </View>
           </View>
 
-          {/* Phone */}
           <View style={styles.infoSection}>
             <View style={styles.infoRow}>
               <Ionicons
@@ -95,15 +94,13 @@ export default function StadiumDetails({
                   { color: Colors[colorScheme ?? "light"].text[200] },
                 ]}
               >
-                {selectedStadium?.telefono}
+                {selectedStadium?.phone}
               </Text>
             </View>
           </View>
 
-          {/* Price */}
-          <Price price={selectedStadium?.precio || 0} />
+          <Price price={selectedStadium?.price || 0} />
 
-          {/* Available Hours */}
           <View style={styles.infoSection}>
             <Text
               style={[
@@ -118,7 +115,7 @@ export default function StadiumDetails({
               showsHorizontalScrollIndicator={false}
               style={styles.hoursContainer}
             >
-              {selectedStadium?.horarios.map((hour, index) => (
+              {selectedStadium?.availableHours.map((hour, index) => (
                 <View
                   key={index}
                   style={[
@@ -145,7 +142,6 @@ export default function StadiumDetails({
             </ScrollView>
           </View>
 
-          {/* Amenities */}
           <View style={styles.infoSection}>
             <Text
               style={[
@@ -190,22 +186,22 @@ export default function StadiumDetails({
             <View style={styles.infoRow}>
               <Ionicons
                 name={
-                  selectedStadium?.disponible
+                  selectedStadium?.available
                     ? "checkmark-circle"
                     : "close-circle"
                 }
                 size={18}
-                color={selectedStadium?.disponible ? "#10B981" : "#EF4444"}
+                color={selectedStadium?.available ? "#10B981" : "#EF4444"}
               />
               <Text
                 style={[
                   styles.infoText,
                   {
-                    color: selectedStadium?.disponible ? "#10B981" : "#EF4444",
+                    color: selectedStadium?.available ? "#10B981" : "#EF4444",
                   },
                 ]}
               >
-                {selectedStadium?.disponible ? "Disponible" : "No disponible"}
+                {selectedStadium?.available ? "Disponible" : "No disponible"}
               </Text>
             </View>
           </View>
@@ -214,17 +210,17 @@ export default function StadiumDetails({
             style={[
               styles.reserveButton,
               {
-                backgroundColor: selectedStadium?.disponible
+                backgroundColor: selectedStadium?.available
                   ? Colors[colorScheme ?? "light"].primary[500]
                   : Colors[colorScheme ?? "light"].borders[300],
               },
             ]}
             /* onPress={handleReservation} */
-            disabled={!selectedStadium?.disponible}
+            disabled={!selectedStadium?.available}
           >
             <Ionicons name="calendar" size={20} color="white" />
             <Text style={styles.reserveButtonText}>
-              {selectedStadium?.disponible ? "Hacer Reserva" : "No Disponible"}
+              {selectedStadium?.available ? "Hacer Reserva" : "No Disponible"}
             </Text>
           </TouchableOpacity>
         </>

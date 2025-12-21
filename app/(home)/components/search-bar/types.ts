@@ -1,13 +1,13 @@
 export type Stadium = {
   id: number;
-  nombre: string;
-  precio: number;
-  direccion: string;
-  telefono: string;
-  imagen: string;
-  horarios: string[];
-  coordenadas: [number, number];
-  disponible: boolean;
+  name: string;
+  price: number;
+  address: string;
+  phone: string;
+  image: string;
+  availableHours: string[];
+  coordinates: [number, number];
+  available: boolean;
   rating: number;
   reviews: number;
   amenities: string[];
